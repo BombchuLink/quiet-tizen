@@ -1,0 +1,217 @@
+{
+  "profile_version": 1,
+  "model": "UN50DU6900DXZA",
+  "firmware": "T-KSU2EDAKUC-1400.0",
+  "os": "Tizen 8.0.0 (Tizen8/TV)",
+  "kernel": "Linux 5.4.249 ARMv7",
+  "runtime": "6.0.9",
+  "registry": "/opt/dbspace/.pkgmgr_parser.db",
+  "groups": {
+    "telemetry-ads": {
+      "description": "Installed analytics, ACR, content-analysis, advertising and targeting app records verified on this TV. Excludes source switching, audio, network, Home and accessibility.",
+      "app_ids": [
+        "com.samsung.tizen.samsung-analytics",
+        "com.samsung.tv.acr",
+        "com.samsung.tv.canalysis-service",
+        "com.samsung.tv.contents-recognition-dbmgr",
+        "com.samsung.tv.adagent-service",
+        "com.samsung.tv.pisa-service",
+        "org.tizen.pisa-control-service",
+        "com.samsung.tv.targeted-ad-service"
+      ]
+    },
+    "mic-voice": {
+      "description": "Tizen 8 optional group: mic-voice",
+      "app_ids": [
+        "com.samsung.tv.alexa-client",
+        "com.samsung.tv.alexa-fullscreen-app",
+        "com.samsung.tv.aov-dashboard",
+        "com.samsung.tv.aov-service",
+        "com.samsung.tv.bixby-context-client",
+        "com.samsung.tv.bixby-prov",
+        "com.samsung.tv.bixbycapsuleviewer",
+        "com.samsung.tv.farfieldvoice",
+        "com.samsung.tv.mybixby",
+        "com.samsung.tv.ondevice-voice",
+        "com.samsung.tv.utterance-recommender-app",
+        "com.samsung.tv.utterance-recommender-core",
+        "com.samsung.tv.voice-instant-app",
+        "com.samsung.tv.voiceassistant-music",
+        "com.samsung.tv.wakeup-engine-alexa",
+        "com.samsung.tv.wakeup-engine-bixby",
+        "org.tizen.voice-app",
+        "org.tizen.voice-app-service",
+        "org.tizen.voice-client",
+        "org.tizen.voice-onboarding"
+      ]
+    },
+    "smartthings-iot": {
+      "description": "Tizen 8 optional group: smartthings-iot",
+      "app_ids": [
+        "com.samsung.tizen.smartthings-client",
+        "com.samsung.tizen.smartthings-hub",
+        "com.samsung.tizen.smartthings-plugin",
+        "com.samsung.tizen.smartthings-plugin-platform",
+        "com.samsung.tizen.smartthings-streaming",
+        "com.samsung.tizen.smartthings-thing",
+        "com.samsung.tv.MultiControl-Service",
+        "com.samsung.tv.MultiControlApp",
+        "com.samsung.tv.coba.mviotcamera",
+        "com.samsung.tv.iot-hub-control",
+        "com.samsung.tv.iot-service-notification-v2",
+        "com.samsung.tv.iotwidget",
+        "com.samsung.tv.iotwidget-camera",
+        "com.samsung.tv.iotwidget-detail",
+        "com.samsung.tv.iotwidget-familycare",
+        "com.samsung.tv.iotwidget-petcare",
+        "com.samsung.tv.iotwidget-security",
+        "com.samsung.tv.iotwidget-sleepreport",
+        "com.samsung.tv.tvcamera-iot-indicator",
+        "com.samsung.tv.tvsensor-iot-service"
+      ]
+    },
+    "gaming": {
+      "description": "Tizen 8 optional group: gaming",
+      "app_ids": [
+        "com.samsung.tv.gamehome",
+        "com.samsung.tv.gamepadguide",
+        "com.samsung.tv.gaminghub",
+        "com.samsung.tv.ghdaemon",
+        "com.samsung.tv.ghservice",
+        "com.samsung.tv.home.game"
+      ]
+    },
+    "tv-plus": {
+      "description": "Tizen 8 optional group: tv-plus",
+      "app_ids": [
+        "com.samsung.tv.slive-daemon",
+        "com.samsung.tv.tvPlusDeeplinker",
+        "com.samsung.tv.tvplus"
+      ]
+    },
+    "browser-hbbtv": {
+      "description": "Tizen 8 optional group: browser-hbbtv",
+      "app_ids": [
+        "com.samsung.tv.ContentsBrowser",
+        "com.samsung.tv.ContentsBrowserDetail",
+        "com.samsung.tv.knox-browser",
+        "com.samsung.tv.knox-browser-autofill",
+        "org.tizen.browser",
+        "org.tizen.hbbtv",
+        "org.tizen.hbbtv-service"
+      ]
+    },
+    "context": {
+      "description": "Tizen 8 optional group: context",
+      "app_ids": [
+        "com.samsung.tv.context-aware-agent",
+        "com.samsung.tv.context-aware-agent-toast-view",
+        "com.samsung.tv.context-aware-grab-control",
+        "com.samsung.tv.context-aware-server-requester",
+        "com.samsung.tv.context-aware-service",
+        "com.samsung.tv.vif",
+        "content-grab-service"
+      ]
+    },
+    "web-browser": {
+      "description": "Web browser only; HbbTV and other browser helpers stay disabled",
+      "app_ids": [
+        "org.tizen.browser"
+      ]
+    }
+  },
+  "stop_markers": [
+    {
+      "unit": "pisa-service.service",
+      "marker": "pisa-service",
+      "group": "telemetry-ads"
+    },
+    {
+      "unit": "canalysis-service.service",
+      "marker": "canalysis-daemon",
+      "group": "telemetry-ads"
+    },
+    {
+      "unit": "com.samsung.tv.bixby-prov.service",
+      "marker": "com.samsung.tv.bixby-prov",
+      "group": "mic-voice"
+    },
+    {
+      "unit": "com.samsung.tv.ondevice-voice.service",
+      "marker": "com.samsung.tv.ondevice-voice",
+      "group": "mic-voice"
+    },
+    {
+      "unit": "org.tizen.voice-app.service",
+      "marker": "org.tizen.voice-app",
+      "group": "mic-voice"
+    },
+    {
+      "unit": "org.tizen.voice-client.service",
+      "marker": "org.tizen.voice-client",
+      "group": "mic-voice"
+    },
+    {
+      "unit": "com.samsung.tv.context-aware-agent.service",
+      "marker": "com.samsung.tv.context-aware-agent",
+      "group": "context"
+    },
+    {
+      "unit": "com.samsung.tv.context-aware-service.service",
+      "marker": "com.samsung.tv.context-aware-service",
+      "group": "context"
+    },
+    {
+      "unit": "com.samsung.tv.ghdaemon.service",
+      "marker": "com.samsung.tv.ghdaemon",
+      "group": "gaming"
+    },
+    {
+      "unit": "slive-provider-daemon.service",
+      "marker": "slive-provider-daemon",
+      "group": "tv-plus"
+    },
+    {
+      "unit": "bms.service",
+      "marker": "bms",
+      "group": "tv-plus"
+    }
+  ],
+  "runtime_only_masks": [
+    "data-service.service",
+    "media-analytics-service.service"
+  ],
+  "preferences": [
+    {
+      "key": "db/was/preload_by_country",
+      "type": "string",
+      "value": "false"
+    },
+    {
+      "key": "db/menu/voice/voice_activated",
+      "type": "bool",
+      "value": "0"
+    },
+    {
+      "key": "db/menu/voice/wakeupless_status",
+      "type": "int",
+      "value": "0"
+    },
+    {
+      "key": "db/si_service/voice_recog_enable",
+      "type": "bool",
+      "value": "0"
+    },
+    {
+      "key": "db/multi-assistant/prelaunch_mode",
+      "type": "bool",
+      "value": "0"
+    }
+  ],
+  "was_cache": {
+    "table": "WASConfigTable",
+    "row": "RESERVED_18",
+    "json_path": "$.rsp.preloadByCountry",
+    "after": "false"
+  }
+}
