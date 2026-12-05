@@ -8,6 +8,9 @@ U8000F)**. It includes **Quiet Home**, a native launcher with a colorful,
 English-language interface, lightweight settings, local app cards and a
 shortcut to native Bluetooth controller pairing.
 
+**Tizen 8 port:** see [tizen8/README.md](tizen8/README.md) for the model-specific
+backport notes, profile, launcher source, and debloat/rollback scripts.
+
 ![Quiet Home layout illustration](docs/quiet-home-preview.svg)
 
 *Layout illustration with the public text-only app cards. Input labels are configurable.*
